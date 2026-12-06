@@ -1,5 +1,8 @@
 # agri-uv-bringup
 
+> ⚠️ **この治具は役目を終え、archive されました。**
+> センサコードは本番ノード **[agri-uv-poe](https://github.com/yasunorioi/agri-uv-poe)**(M5Stack ATOM PoE + `agri-node-poe-core`)に 1:1 移植済みです。新規はそちらを参照してください。
+
 DFRobot Gravity UV Index Sensor [**SEN0636**](https://wiki.dfrobot.com/sen0636/)（240–370nm、UV/UVA/UVB/UVC、UV Index 0–11 +
 Risk Level 0–4 + 生値 mV）の **疎通確認用スケッチ**。値を目視しながら配線・設置位置を
 決めるための治具で、最終形ではない。本番は Atom PoE ノード（`agri-uv-poe`）に 1:1 移植予定。
